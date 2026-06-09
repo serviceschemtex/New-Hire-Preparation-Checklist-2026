@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Hire Preparation Checklist 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+
+  :root {
+    --navy:        #13355A;
+    --navy-dark:   #0e2645;
+    --navy-mid:    #1a4270;
+    --cyan:        #00acdc;
+    --cyan-light:  #e6f7fc;
+    --cyan-mid:    #a0d3f2;
+    --amber:       #faaf40;
+    --amber-light: #fff6e0;
+    --black:       #000000;
+    --gray-50:     #f5f8fb;
+    --gray-100:    #eaf0f6;
+    --gray-200:    #d2dde8;
+    --gray-400:    #8fa8be;
+    --gray-600:    #4a6580;
+    --white:       #ffffff;
+    --green-light: #d6f5e3;
+    --green:       #1a7a45;
+    --font-main:   'Inter', sans-serif;
+    --font-mono:   'DM Mono', monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font-main); background: var(--gray-50); color: var(--black); font-size: 14px; line-height: 1.5; }
+
+  /* ── HEADER ── */
+  .page-header { background: var(--navy); color: white; padding: 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+  .header-inner { max-width: 1140px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .header-brand { display: flex; align-items: center; gap: 14px; }
+  .header-logo { width: 38px; height: 38px; background: var(--cyan); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .header-title { font-size: 17px; font-weight: 700; letter-spacing: -.2px; color: white; }
+  .header-title span { color: var(--amber); }
+  .header-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 15px; border-radius: 6px; font-size: 12.5px; font-weight: 600; cursor: pointer; border: none; font-family: var(--font-main); transition: all .15s; white-space: nowrap; }
+  .btn:active { transform: scale(.97); }
+  .btn-primary   { background: var(--cyan); color: var(--navy); }
+  .btn-primary:hover   { background: #00c0f5; }
+  .btn-amber     { background: var(--amber); color: var(--navy); }
+  .btn-amber:hover     { background: #ffc052; }
+  .btn-ghost     { background: rgba(255,255,255,.1); color: white; border: 1px solid rgba(255,255,255,.2); }
+  .btn-ghost:hover     { background: rgba(255,255,255,.2); }
+  .btn-danger    { background: #c0392b; color: white; }
+  .btn-danger:hover    { background: #a93226; }
+  .btn-add       { background: var(--cyan-light); color: var(--navy); border: 1.5px dashed var(--cyan); font-size: 12px; }
+  .btn-add:hover       { background: var(--cyan-mid); }
+  .btn-sm        { padding: 5px 10px; font-size: 11.5px; }
+
+  /* ── PROGRESS BAR ── */
+  .progress-bar-wrap { background: var(--navy-dark); padding: 9px 24px; }
+  .progress-bar-inner { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+  .progress-track { flex: 1; background: rgba(255,255,255,.12); border-radius: 99px; height: 7px; overflow: hidden; }
+  .progress-fill { height: 100%; background: linear-gradient(90deg, var(--cyan), var(--amber)); border-radius: 99px; transition: width .4s ease; }
+  .progress-label { font-size: 11.5px; color: rgba(255,255,255,.75); white-space: nowrap; font-weight: 500; }
+
+  /* ── TABS ── */
+  .tabs-wrap { background: white; border-bottom: 2px solid var(--gray-200); position: sticky; top: 101px; z-index: 90; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .tabs-inner { max-width: 1140px; margin: 0 auto; display: flex; overflow-x: auto; padding: 0 24px; gap: 2px; scrollbar-width: none; }
+  .tabs-inner::-webkit-scrollbar { display: none; }
+  .tab { padding: 11px 16px; font-size: 12.5px; font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; color: var(--gray-600); transition: color .15s, border-color .15s; background: none; border-top: none; border-left: none; border-right: none; font-family: var(--font-main); }
+  .tab:hover { color: var(--navy); }
+  .tab.active { color: var(--navy); border-bottom-color: var(--cyan); }
+
+  /* ── MAIN ── */
+  .main { max-width: 1140px; margin: 0 auto; padding: 24px; }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  /* ── INFO PANEL ── */
+  .info-panel { background: white; border-radius: 10px; border: 1px solid var(--gray-200); padding: 22px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.05); }
+  .panel-heading { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 16px; display: flex; align-items: center; gap: 9px; }
+  .panel-heading::before { content: ''; display: block; width: 4px; height: 18px; background: var(--cyan); border-radius: 2px; flex-shrink: 0; }
+  .info-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 13px; }
+  .info-field label { display: block; font-size: 10.5px; font-weight: 700; color: var(--gray-600); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px; }
+  .info-field input, .info-field select { width: 100%; padding: 8px 10px; border: 1.5px solid var(--gray-200); border-radius: 6px; font-size: 13px; font-family: var(--font-main); color: var(--black); background: white; transition: border-color .15s; }
+  .info-field input:focus, .info-field select:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 3px var(--cyan-light); }
+
+  /* ── SECTION ── */
+  .section { margin-bottom: 22px; }
+  .section-header { display: flex; align-items: center; justify-content: space-between; background: var(--navy); color: white; padding: 13px 18px; border-radius: 8px 8px 0 0; cursor: pointer; user-select: none; }
+  .section-header-left { display: flex; align-items: center; gap: 11px; }
+  .section-icon { font-size: 17px; }
+  .section-title { font-size: 13.5px; font-weight: 700; }
+  .section-badge { background: rgba(255,255,255,.15); color: white; font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 99px; }
+  .section-badge.done { background: var(--cyan); color: var(--navy); }
+  .section-chevron { font-size: 11px; transition: transform .2s; opacity: .7; }
+  .section-chevron.open { transform: rotate(180deg); }
+  .section-body { background: white; border: 1px solid var(--gray-200); border-top: none; border-radius: 0 0 8px 8px; overflow: hidden; }
+
+  /* ── CATEGORY GROUP ── */
+  .cat-group { border-bottom: 1px solid var(--gray-100); }
+  .cat-group:last-child { border-bottom: none; }
+  .cat-header { padding: 9px 18px; font-size: 10.5px; font-weight: 700; letter-spacing: .7px; text-transform: uppercase; color: var(--navy); background: var(--cyan-light); border-bottom: 1px solid var(--cyan-mid); display: flex; align-items: center; gap: 8px; }
+  .cat-header::before { content: ''; width: 3px; height: 12px; background: var(--cyan); border-radius: 2px; display: block; }
+
+  /* ── TABLE HEADER ── */
+  .tasks-thead { display: grid; grid-template-columns: 36px 1fr 130px 140px 120px 36px; gap: 10px; padding: 8px 18px; background: var(--gray-100); border-bottom: 1px solid var(--gray-200); font-size: 10px; font-weight: 700; color: var(--gray-600); text-transform: uppercase; letter-spacing: .5px; }
+
+  /* ── TASK ROW ── */
+  .task-row { display: grid; grid-template-columns: 36px 1fr 130px 140px 120px 36px; align-items: start; gap: 10px; padding: 10px 18px; border-bottom: 1px solid var(--gray-100); transition: background .1s; }
+  .task-row:last-child { border-bottom: none; }
+  .task-row:hover { background: var(--gray-50); }
+  .task-row.completed { background: var(--green-light); }
+  .task-row.completed .task-name { text-decoration: line-through; color: var(--gray-400); }
+
+  .task-check-wrap { display: flex; align-items: flex-start; padding-top: 2px; }
+  .task-check { width: 19px; height: 19px; border-radius: 5px; border: 2px solid var(--gray-200); cursor: pointer; appearance: none; background: white; flex-shrink: 0; transition: background .15s, border-color .15s; position: relative; }
+  .task-check:checked { background: var(--cyan); border-color: var(--cyan); }
+  .task-check:checked::after { content: '✓'; position: absolute; color: white; font-size: 11px; font-weight: 800; top: 50%; left: 50%; transform: translate(-50%, -53%); }
+
+  .task-content { min-width: 0; }
+  .task-name { font-size: 12.5px; font-weight: 500; color: var(--black); line-height: 1.4; margin-bottom: 2px; }
+  .task-name[contenteditable="true"] { outline: none; border-bottom: 1.5px solid var(--cyan); padding-bottom: 1px; background: var(--cyan-light); border-radius: 3px; padding: 1px 4px; }
+  .task-how { font-size: 11px; color: var(--gray-600); font-style: italic; line-height: 1.35; }
+  .task-how[contenteditable="true"] { outline: none; border-bottom: 1.5px dashed var(--cyan-mid); }
+
+  .task-meta { font-size: 11.5px; color: var(--gray-600); line-height: 1.35; }
+  .task-meta strong { font-weight: 600; color: var(--black); }
+
+  .task-timing { font-size: 11px; }
+  .timing-badge { display: inline-block; padding: 2px 7px; border-radius: 99px; font-size: 10.5px; font-weight: 600; background: var(--amber-light); color: #8a5a00; }
+
+  .task-notes-wrap { display: flex; flex-direction: column; }
+  .task-note-input { width: 100%; padding: 5px 8px; border: 1.5px solid var(--gray-200); border-radius: 5px; font-size: 11px; font-family: var(--font-main); color: var(--black); resize: vertical; min-height: 30px; background: white; transition: border-color .15s; }
+  .task-note-input:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 2px var(--cyan-light); }
+  .task-note-input::placeholder { color: var(--gray-400); }
+
+  .task-delete-wrap { display: flex; align-items: flex-start; padding-top: 1px; }
+  .task-delete-btn { width: 22px; height: 22px; border-radius: 5px; border: none; background: none; color: var(--gray-400); cursor: pointer; font-size: 14px; display: flex; align-items: center; justify-content: center; transition: background .15s, color .15s; padding: 0; line-height: 1; }
+  .task-delete-btn:hover { background: #fee2e2; color: #c0392b; }
+
+  /* ── ADD TASK FORM ── */
+  .add-task-bar { padding: 12px 18px; background: var(--gray-50); border-top: 1px solid var(--gray-100); }
+  .add-task-fields { display: grid; grid-template-columns: 1fr 130px 140px 120px auto; gap: 8px; align-items: start; }
+  .add-task-fields input, .add-task-fields select { padding: 7px 9px; border: 1.5px solid var(--gray-200); border-radius: 6px; font-size: 12px; font-family: var(--font-main); color: var(--black); background: white; width: 100%; }
+  .add-task-fields input:focus, .add-task-fields select:focus { outline: none; border-color: var(--cyan); }
+  .add-task-fields input::placeholder { color: var(--gray-400); }
+  .add-task-subrow { display: grid; grid-template-columns: 1fr 130px 140px 120px auto; gap: 8px; margin-top: 6px; align-items: start; }
+  .add-task-subrow input { padding: 5px 9px; border: 1.5px solid var(--gray-200); border-radius: 6px; font-size: 11.5px; font-family: var(--font-main); color: var(--black); background: white; width: 100%; }
+  .add-task-subrow input:focus { outline: none; border-color: var(--cyan); }
+  .add-task-subrow input::placeholder { color: var(--gray-400); font-style: italic; }
+
+  /* ── ORIENTATION TABLE ── */
+  .orient-thead { display: grid; grid-template-columns: 36px 1fr 110px 110px 100px 100px 36px; gap: 10px; padding: 8px 18px; background: var(--gray-100); border-bottom: 1px solid var(--gray-200); font-size: 10px; font-weight: 700; color: var(--gray-600); text-transform: uppercase; letter-spacing: .5px; }
+  .orient-row { display: grid; grid-template-columns: 36px 1fr 110px 110px 100px 100px 36px; align-items: start; gap: 10px; padding: 10px 18px; border-bottom: 1px solid var(--gray-100); transition: background .1s; }
+  .orient-row:hover { background: var(--gray-50); }
+  .orient-row.completed { background: var(--green-light); }
+  .orient-row.completed .task-name { text-decoration: line-through; color: var(--gray-400); }
+  .date-input { width: 100%; padding: 5px 7px; border: 1.5px solid var(--gray-200); border-radius: 5px; font-size: 11px; font-family: var(--font-mono); color: var(--black); background: white; }
+  .date-input:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 2px var(--cyan-light); }
+
+  .add-orient-bar { padding: 12px 18px; background: var(--gray-50); border-top: 1px solid var(--gray-100); }
+  .add-orient-fields { display: grid; grid-template-columns: 1fr 110px 110px 100px 100px auto; gap: 8px; align-items: start; }
+  .add-orient-fields input { padding: 7px 9px; border: 1.5px solid var(--gray-200); border-radius: 6px; font-size: 12px; font-family: var(--font-main); color: var(--black); background: white; width: 100%; }
+  .add-orient-fields input:focus { outline: none; border-color: var(--cyan); }
+  .add-orient-fields input::placeholder { color: var(--gray-400); }
+
+  /* ── SAVE INDICATOR ── */
+  .save-indicator { position: fixed; bottom: 20px; right: 20px; background: var(--navy); color: white; padding: 10px 16px; border-radius: 8px; font-size: 12px; font-weight: 600; display: flex; align-items: center; gap: 8px; z-index: 999; opacity: 0; transition: opacity .3s; pointer-events: none; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+  .save-indicator.show { opacity: 1; }
+  .save-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cyan); }
+
+  /* ── MODAL ── */
+  .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 500; display: none; align-items: center; justify-content: center; }
+  .modal-overlay.open { display: flex; }
+  .modal { background: white; border-radius: 12px; padding: 28px; width: 420px; max-width: 92vw; box-shadow: 0 8px 32px rgba(0,0,0,.22); }
+  .modal h3 { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+  .modal p { font-size: 13px; color: var(--gray-600); margin-bottom: 20px; }
+  .modal-actions { display: flex; gap: 10px; justify-content: flex-end; }
+
+  /* ── SIGN-OFF ── */
+  .signoff-block { border: 1px solid var(--gray-200); border-radius: 8px; margin-bottom: 20px; overflow: hidden; }
+  .signoff-block-header { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: var(--navy); }
+  .signoff-block-title { font-size: 13.5px; font-weight: 700; color: white; }
+  .signoff-role-pill { font-size: 10.5px; font-weight: 800; padding: 3px 10px; border-radius: 99px; text-transform: uppercase; letter-spacing: .5px; flex-shrink: 0; }
+  .employee-header .signoff-role-pill { background: var(--cyan); color: var(--navy); }
+  .manager-header  .signoff-role-pill { background: var(--amber); color: var(--navy); }
+  .hr-header       .signoff-role-pill { background: var(--cyan-mid); color: var(--navy); }
+  .signoff-block-body { padding: 20px 22px; background: white; }
+  .signoff-statement { font-size: 12.5px; color: var(--gray-600); line-height: 1.6; margin-bottom: 18px; padding: 12px 14px; background: var(--gray-50); border-left: 3px solid var(--cyan); border-radius: 0 6px 6px 0; }
+  .signoff-row { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 14px; }
+  .signoff-field-wrap { flex: 1; min-width: 160px; }
+  .signoff-field-narrow { flex: 0 0 160px; }
+  .signoff-field-wrap label { display: block; font-size: 10.5px; font-weight: 700; color: var(--gray-600); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 6px; }
+  .signoff-field-wrap input { width: 100%; padding: 9px 0 7px; border: none; border-bottom: 2px solid var(--gray-200); font-size: 14px; font-family: var(--font-main); color: var(--black); background: transparent; transition: border-color .15s; }
+  .signoff-field-wrap input:focus { outline: none; border-bottom-color: var(--cyan); }
+  .signoff-field-wrap input::placeholder { color: var(--gray-400); font-size: 13px; }
+  .signoff-underline-label { font-size: 10px; color: var(--gray-400); margin-top: 4px; letter-spacing: .3px; }
+  .signoff-status-row { font-size: 12px; font-weight: 600; min-height: 26px; }
+  .signoff-status-row.signed   { color: var(--green); }
+  .signoff-status-row.unsigned { color: var(--gray-400); }
+  .signoff-complete-banner { background: var(--navy); color: white; border-radius: 8px; padding: 16px 20px; font-size: 13.5px; margin-top: 4px; display: flex; align-items: center; gap: 10px; }
+  .signoff-complete-banner strong { font-weight: 700; }
+
+  @media print {
+    .page-header, .tabs-wrap, .btn, .task-note-input, .date-input { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .save-indicator, .task-delete-btn, .add-task-bar, .add-orient-bar, .header-actions { display: none !important; }
+    .tab-content { display: block !important; }
+    .tabs-wrap { display: none; }
+  }
+
+  @media (max-width: 720px) {
+    .task-row, .tasks-thead { grid-template-columns: 30px 1fr 30px; }
+    .task-row > *:nth-child(3), .task-row > *:nth-child(4), .task-row > *:nth-child(5),
+    .tasks-thead > *:nth-child(3), .tasks-thead > *:nth-child(4), .tasks-thead > *:nth-child(5) { display: none; }
+    .add-task-fields, .add-task-subrow { grid-template-columns: 1fr auto; }
+    .add-task-fields > *:nth-child(n+2):not(:last-child), .add-task-subrow > *:nth-child(n+2):not(:last-child) { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <div class="header-logo">👤</div>
+      <div class="header-title">New Hire <span>Preparation Checklist</span></div>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-ghost" onclick="window.print()">🖨 Print</button>
+      <button class="btn btn-ghost" onclick="confirmClear()">🗑 Clear All</button>
+      <button class="btn btn-primary" onclick="saveData()">💾 Save Progress</button>
+    </div>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="progress-bar-inner">
+      <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <span class="progress-label" id="progressLabel">0 / 0 tasks complete</span>
+    </div>
+  </div>
+</div>
+
+<div class="tabs-wrap">
+  <div class="tabs-inner">
+    <button class="tab active"  onclick="switchTab('info',this)">👤 Employee Info</button>
+    <button class="tab" onclick="switchTab('preemployment',this)">📋 Pre-Employment</button>
+    <button class="tab" onclick="switchTab('adminI',this)">🖥 Admin I</button>
+    <button class="tab" onclick="switchTab('adminII',this)">📦 Admin II</button>
+    <button class="tab" onclick="switchTab('controller',this)">💳 Controller</button>
+    <button class="tab" onclick="switchTab('manager',this)">👔 Manager</button>
+    <button class="tab" onclick="switchTab('hr',this)">🏢 HR</button>
+    <button class="tab" onclick="switchTab('labops',this)">🔬 Lab / Ops</button>
+    <button class="tab" onclick="switchTab('salesops',this)">📊 Sales Ops PM</button>
+    <button class="tab" onclick="switchTab('orientation',this)">🎓 Orientation</button>
+    <button class="tab" onclick="switchTab('signoff',this)">✅ Sign-Off</button>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- EMPLOYEE INFO -->
+<div class="tab-content active" id="tab-info">
+  <div class="info-panel">
+    <div class="panel-heading">Employee Information</div>
+    <div class="info-grid">
+      <div class="info-field"><label>Last Name, First Name</label><input type="text" id="empName" placeholder="Doe, Jane"></div>
+      <div class="info-field"><label>Job Title</label><input type="text" id="empTitle" placeholder="e.g. Sales Representative"></div>
+      <div class="info-field"><label>Department</label><input type="text" id="empDept" placeholder="e.g. Sales"></div>
+      <div class="info-field"><label>District</label><input type="text" id="empDistrict" placeholder="e.g. Midwest"></div>
+      <div class="info-field"><label>Manager</label><input type="text" id="empManager" placeholder="Manager name"></div>
+      <div class="info-field"><label>Start / Effective Date</label><input type="date" id="empStart"></div>
+      <div class="info-field"><label>Street Address</label><input type="text" id="empAddress" placeholder="123 Main St"></div>
+      <div class="info-field"><label>City, State, Zip</label><input type="text" id="empCity" placeholder="Minneapolis, MN 55401"></div>
+      <div class="info-field"><label>Personal Email</label><input type="email" id="empPersonalEmail" placeholder="jane@email.com"></div>
+      <div class="info-field"><label>Personal Cell</label><input type="tel" id="empPersonalCell" placeholder="(555) 000-0000"></div>
+      <div class="info-field"><label>Company Email</label><input type="email" id="empCompanyEmail" placeholder="jane@company.com"></div>
+      <div class="info-field"><label>Company Cell</label><input type="tel" id="empCompanyCell" placeholder="(555) 000-0000"></div>
+      <div class="info-field"><label>Employee ID</label><input type="text" id="empId" placeholder="Assigned by HR"></div>
+      <div class="info-field"><label>Building Key Issued</label><input type="text" id="empKey" placeholder="Key # or N/A"></div>
+    </div>
+  </div>
+  <div class="info-panel">
+    <div class="panel-heading">Compensation &amp; Vehicle</div>
+    <div class="info-grid">
+      <div class="info-field"><label>Draw – Monthly Amount</label><input type="text" id="drawMonthly" placeholder="$0.00 / month"></div>
+      <div class="info-field"><label>Draw – Effective Date</label><input type="date" id="drawEffective"></div>
+      <div class="info-field"><label>Draw – First Payroll Date</label><input type="date" id="drawFirst"></div>
+      <div class="info-field"><label>Draw – Expiration Date</label><input type="date" id="drawExpiry"></div>
+      <div class="info-field"><label>Vehicle Plan</label>
+        <select id="vehiclePlan"><option value="">— Select —</option><option>Company Vehicle</option><option>Personal Vehicle Reimbursement</option><option>N/A</option></select>
+      </div>
+      <div class="info-field"><label>Driver's License #</label><input type="text" id="dlNumber" placeholder="DL number"></div>
+      <div class="info-field"><label>DL Expiration Date</label><input type="date" id="dlExpiry"></div>
+      <div class="info-field"><label>DL State</label><input type="text" id="dlState" placeholder="MN"></div>
+      <div class="info-field"><label>Date of Birth</label><input type="date" id="empDob"></div>
+    </div>
+  </div>
+</div>
+
+<!-- CHECKLIST TABS (dynamically rendered) -->
+<div class="tab-content" id="tab-preemployment"><div class="section" id="section-preemployment"></div></div>
+<div class="tab-content" id="tab-adminI"><div class="section" id="section-adminI"></div></div>
+<div class="tab-content" id="tab-adminII"><div class="section" id="section-adminII"></div></div>
+<div class="tab-content" id="tab-controller"><div class="section" id="section-controller"></div></div>
+<div class="tab-content" id="tab-manager"><div class="section" id="section-manager"></div></div>
+<div class="tab-content" id="tab-hr"><div class="section" id="section-hr"></div></div>
+<div class="tab-content" id="tab-labops"><div class="section" id="section-labops"></div></div>
+<div class="tab-content" id="tab-salesops"><div class="section" id="section-salesops"></div></div>
+<div class="tab-content" id="tab-orientation"><div class="section" id="section-orientation"></div></div>
+
+<div class="tab-content" id="tab-signoff">
+  <div class="info-panel">
+    <div class="panel-heading">Onboarding Sign-Off</div>
+    <p style="font-size:13px;color:var(--gray-600);margin-bottom:24px;line-height:1.6;">By completing this sign-off, each party confirms that all onboarding tasks, orientation requirements, and responsibilities have been fulfilled. Please type your full name and date below to acknowledge.</p>
+
+    <!-- EMPLOYEE -->
+    <div class="signoff-block">
+      <div class="signoff-block-header employee-header">
+        <span class="signoff-role-pill">Employee</span>
+        <span class="signoff-block-title">Employee Acknowledgment</span>
+      </div>
+      <div class="signoff-block-body">
+        <p class="signoff-statement">I confirm that I have received all necessary equipment, system access, and orientation materials. I have reviewed company policies and understand my role and responsibilities.</p>
+        <div class="signoff-row">
+          <div class="signoff-field-wrap">
+            <label>Full Name</label>
+            <input type="text" id="so-emp-name" placeholder="Type full name" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Printed Name</div>
+          </div>
+          <div class="signoff-field-wrap signoff-field-narrow">
+            <label>Date</label>
+            <input type="date" id="so-emp-date" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Date</div>
+          </div>
+        </div>
+        <div class="signoff-status-row" id="status-employee"></div>
+      </div>
+    </div>
+
+    <!-- MANAGER -->
+    <div class="signoff-block">
+      <div class="signoff-block-header manager-header">
+        <span class="signoff-role-pill">Manager</span>
+        <span class="signoff-block-title">Manager Acknowledgment</span>
+      </div>
+      <div class="signoff-block-body">
+        <p class="signoff-statement">I confirm that all pre-employment, onboarding, and orientation tasks assigned to me and my team have been completed. The employee has been properly introduced to their role, team, and responsibilities.</p>
+        <div class="signoff-row">
+          <div class="signoff-field-wrap">
+            <label>Full Name</label>
+            <input type="text" id="so-mgr-name" placeholder="Type full name" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Printed Name</div>
+          </div>
+          <div class="signoff-field-wrap">
+            <label>Title</label>
+            <input type="text" id="so-mgr-title" placeholder="Job title" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Title</div>
+          </div>
+          <div class="signoff-field-wrap signoff-field-narrow">
+            <label>Date</label>
+            <input type="date" id="so-mgr-date" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Date</div>
+          </div>
+        </div>
+        <div class="signoff-status-row" id="status-manager"></div>
+      </div>
+    </div>
+
+    <!-- HR -->
+    <div class="signoff-block">
+      <div class="signoff-block-header hr-header">
+        <span class="signoff-role-pill">HR</span>
+        <span class="signoff-block-title">HR Acknowledgment</span>
+      </div>
+      <div class="signoff-block-body">
+        <p class="signoff-statement">I confirm that all HR-related onboarding requirements have been fulfilled, including payroll setup, benefits enrollment, compliance documentation, and I-9 / eVerify completion.</p>
+        <div class="signoff-row">
+          <div class="signoff-field-wrap">
+            <label>Full Name</label>
+            <input type="text" id="so-hr-name" placeholder="Type full name" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Printed Name</div>
+          </div>
+          <div class="signoff-field-wrap">
+            <label>Title</label>
+            <input type="text" id="so-hr-title" placeholder="Job title" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Title</div>
+          </div>
+          <div class="signoff-field-wrap signoff-field-narrow">
+            <label>Date</label>
+            <input type="date" id="so-hr-date" oninput="saveSignoff()">
+            <div class="signoff-underline-label">Date</div>
+          </div>
+        </div>
+        <div class="signoff-status-row" id="status-hr"></div>
+      </div>
+    </div>
+
+    <!-- COMPLETION BANNER -->
+    <div class="signoff-complete-banner" id="signoff-complete-banner" style="display:none;">
+      🎉 <strong>Onboarding Complete —</strong> All three parties have signed off.
+    </div>
+
+  </div>
+</div>
+
+</div><!-- /main -->
+
+<div class="save-indicator" id="saveIndicator"><div class="save-dot"></div> Progress saved</div>
+
+<!-- CONFIRM MODAL -->
+<div class="modal-overlay" id="clearModal">
+  <div class="modal">
+    <h3>Clear All Data?</h3>
+    <p>This will reset all checkboxes, notes, dates, employee information, and sign-off entries. Any tasks you have <strong>added</strong> will be kept. This cannot be undone.</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" style="color:var(--gray-600);border-color:var(--gray-200)" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-danger" onclick="clearAll()">Yes, Clear Everything</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════
+//  DEFAULT TASK DATA
+// ═══════════════════════════════════════════
+const DEFAULT_TASKS = {
+  preemployment: {
+    label:'📋 Pre-Employment & Offer Management', icon:'📋',
+    tasks:[
+      {id:'pe1',  cat:'Pre-Offer & Offer Mgmt', task:'Complete Job Offer Request and send to HR', who:'Manager', timing:'Pre-Employment', how:'Via Teams using Offer Letter Questionnaire'},
+      {id:'pe2',  cat:'Pre-Offer & Offer Mgmt', task:'Start New Employee Checklist', who:'HR', timing:'Pre-Employment', how:'Via Teams – Employment Workflow / Employee Actions'},
+      {id:'pe3',  cat:'Pre-Offer & Offer Mgmt', task:'Notify candidate of intent to send formal offer letter', who:'Manager', timing:'Pre-Employment', how:'Via Indeed or phone'},
+      {id:'pe4',  cat:'Pre-Offer & Offer Mgmt', task:'Draft offer letter and forward to manager for approval', who:'HR', timing:'Within 48 hrs of request', how:'Using Offer Letter Template'},
+      {id:'pe5',  cat:'Pre-Offer & Offer Mgmt', task:'Approve offer letter and notify HR', who:'Manager', timing:'Pre-Employment', how:'Via Teams Chat'},
+      {id:'pe6',  cat:'Pre-Offer & Offer Mgmt', task:'Send offer letter via DocuSign (Background check auth, Non-compete, e-Verify, Benefits)', who:'HR', timing:'Within 48 hrs of request', how:'Via DocuSign'},
+      {id:'pe7',  cat:'Pre-Offer & Offer Mgmt', task:'Employee reviews and signs offer letter & background check authorization', who:'Employee', timing:'Pre-Employment', how:'Via DocuSign'},
+      {id:'pe8',  cat:'Pre-Offer & Offer Mgmt', task:'Save DocuSign documents to Employee HR Folder', who:'HR', timing:'Within 48 hrs', how:'Download to HR Folder'},
+      {id:'pe9',  cat:'Screening', task:'Conduct background check; save to personnel folder; inform manager of results', who:'HR', timing:'Within 24 hrs of receipt', how:'Via McDowell Agency'},
+      {id:'pe10', cat:'Announcement', task:'Notify Employee Workflow Team to complete Sections 4–5', who:'HR', timing:'Pre-Employment', how:'Via Teams – Channel Employee Actions'},
+    ]
+  },
+  adminI: {
+    label:'🖥 Admin I Tasks', icon:'🖥',
+    tasks:[
+      {id:'a1_1', cat:'IT & Systems Access', task:'Grant SharePoint Access', who:'Admin I', timing:'Following AD setup', how:'SharePoint'},
+      {id:'a1_2', cat:'IT & Systems Access', task:'Add to Outlook Public Folder – Employee List', who:'Admin I', timing:'After Marco IT Template', how:'Within Outlook'},
+      {id:'a1_3', cat:'Assets & Equipment', task:'Order onsite phone if needed', who:'Admin I', timing:'Upon hiring notification', how:'Contact Arvig'},
+      {id:'a1_4', cat:'Assets & Equipment', task:'Add phone number to Arvig system if needed', who:'Admin I', timing:'Upon hiring notification', how:'Arvig portal'},
+      {id:'a1_5', cat:'IT & Systems Access', task:'Add email address for copier/scanner/fax', who:'Admin I', timing:'Following AD setup', how:'Konica Minolta settings'},
+      {id:'a1_6', cat:'IT & Systems Access', task:'Create Chemtex Reports account', who:'Admin I', timing:'Upon hiring notification', how:'Chemtex Reports'},
+      {id:'a1_7', cat:'Administrative Updates', task:'Order business cards and mail to employee', who:'Admin I', timing:'First week', how:'Asana Portal'},
+      {id:'a1_8', cat:'Administrative Updates', task:'Update "Who to Call List" and repost to SharePoint', who:'Admin I', timing:'After cell # assigned', how:'Update Word document'},
+      {id:'a1_9', cat:'First Day Prep – On-Site', task:'Secure lodging for on-site visit', who:'Admin I', timing:'Pre-start', how:''},
+      {id:'a1_10',cat:'First Day Prep – On-Site', task:'Coordinate lunch/dinner plans for on-site visit', who:'Admin I', timing:'Pre-start', how:''},
+      {id:'a1_11',cat:'First Day Prep – On-Site', task:'Finalize agenda for on-site visit; send to all parties', who:'Admin I', timing:'Pre-start', how:''},
+      {id:'a1_12',cat:'First Day Prep – On-Site', task:'Create welcome sign for lobby prior to arrival', who:'Admin I', timing:'Pre-start', how:''},
+      {id:'a1_13',cat:'First Day Prep', task:'Send Onboarding email to employee', who:'Admin I', timing:'1–2 days before start', how:'Email to employee'},
+    ]
+  },
+  adminII: {
+    label:'📦 Admin II Tasks', icon:'📦',
+    tasks:[
+      {id:'a2_1', cat:'IT & Systems Access', task:'Add or Update position in Training Manager', who:'Admin II', timing:'Following AD setup', how:'Training Manager Software'},
+      {id:'a2_2', cat:'Assets & Equipment', task:'Send or provide Brainbook to Sales Personnel', who:'Admin II', timing:'Within first week', how:'SharePoint Sales Document Library'},
+      {id:'a2_3', cat:'IT & Systems Access', task:'Create New User in Commissions (DocuSign Website)', who:'Admin II', timing:'Once email assigned', how:'DocuSign Website'},
+      {id:'a2_4', cat:'Assets & Equipment', task:'Send employee credit card policy for signature', who:'Admin II', timing:'By Start Date', how:'Via DocuSign'},
+      {id:'a2_5', cat:'Company Vehicle', task:'Order vehicle', who:'Admin II', timing:'When instructed by President', how:'Enterprise'},
+      {id:'a2_6', cat:'Company Vehicle', task:'Add driver to Efleets', who:'Admin II', timing:'When vehicle received', how:'Efleets Portal'},
+      {id:'a2_7', cat:'Company Vehicle', task:'Assign driver to vehicle', who:'Admin II', timing:'When vehicle received', how:'Efleets Portal'},
+      {id:'a2_8', cat:'Company Vehicle', task:'Insure vehicle', who:'Admin II', timing:'Upon signed lease/purchase', how:'McGowan Insurance'},
+      {id:'a2_9', cat:'Company Vehicle', task:'Send Insurance Card to employee', who:'Admin II', timing:'Upon receipt of insurance card', how:'Email PDF copy'},
+      {id:'a2_10',cat:'Company Vehicle', task:'Send Maintenance Card to employee', who:'Admin II', timing:'Upon driver assignment', how:'Email PDF copy'},
+      {id:'a2_11',cat:'Company Vehicle', task:'Send employee Auto Plan', who:'Admin II', timing:'Prior to start date', how:'Via DocuSign'},
+      {id:'a2_12',cat:'Company Vehicle', task:'Order and Assign Gas Card', who:'Admin II', timing:'When vehicle received', how:'Wex website'},
+      {id:'a2_13',cat:'Personal Vehicle', task:'Request proof of personal auto insurance', who:'Admin II', timing:'Upon email from employee', how:'Email employee; scan and save to Admin SharePoint Fleet'},
+      {id:'a2_14',cat:'Personal Vehicle', task:'Update Vehicle Plan and Driver worksheet', who:'Admin II', timing:'Upon receipt', how:''},
+      {id:'a2_15',cat:'Administrative Updates', task:'Send out "What the Heck is EOS?"', who:'Admin II', timing:'First week', how:''},
+      {id:'a2_16',cat:'IT & Systems Access', task:'Add or update Employee in LMS365', who:'Admin II', timing:'By Start Date', how:'LMS365'},
+    ]
+  },
+  controller: {
+    label:'💳 Controller Tasks', icon:'💳',
+    tasks:[
+      {id:'ct1', cat:'IT & Systems – Chempax', task:'Set up new user or sales agent in Chempax (AD1 or CN2)', who:'Controller', timing:'By Start Date', how:'Setup in AD1 or CN2'},
+      {id:'ct2', cat:'IT & Systems – Chempax', task:'Email CTS@Datacor.com to set up new user in SQL Database (provide username & phone for Duo)', who:'Controller', timing:'By Start Date', how:'Email Datacor'},
+      {id:'ct3', cat:'Assets & Equipment', task:'Order cell phone if needed; update phone # on Employee Info tab', who:'Controller', timing:'By Start Date', how:'Order cell phone'},
+      {id:'ct4', cat:'IT & Systems Access', task:'Create ExpenseWire account', who:'Controller', timing:'By Start Date', how:'ExpenseWire'},
+      {id:'ct5', cat:'Credit Card', task:'Mail company credit card for expenses (create user in Bill.com)', who:'Controller', timing:'By Start Date', how:'Bill.com'},
+      {id:'ct6', cat:'Credit Card', task:'Send employee email re: company credit card policy and instructions', who:'Controller', timing:'By Start Date', how:'Email with attached documents'},
+      {id:'ct7', cat:'Credit Card', task:'Setup user in Bill.com; assign to budget and funds', who:'Controller', timing:'By Start Date', how:'Bill.com'},
+    ]
+  },
+  manager: {
+    label:'👔 Manager Tasks', icon:'👔',
+    tasks:[
+      {id:'mg1',  cat:'HRIS & Payroll', task:'Update employee\'s title/wage if this was a promotion', who:'Manager', timing:'By Start Date', how:'Via Paylocity'},
+      {id:'mg2',  cat:'HRIS & Payroll', task:'If Manager role, ensure all direct reports are assigned', who:'Manager', timing:'By Start Date', how:'Via Paylocity'},
+      {id:'mg3',  cat:'IT & Systems Access', task:'Assign Employee to Teams & Channel Access', who:'Manager', timing:'Following AD setup', how:'Microsoft Teams'},
+      {id:'mg4',  cat:'Learning Management', task:'Review training requirements in LMS365', who:'Manager', timing:'Following AD setup', how:'LMS365'},
+      {id:'mg5',  cat:'Learning Management', task:'Schedule training as determined in LMS365', who:'Manager', timing:'Following AD setup', how:'LMS365'},
+      {id:'mg6',  cat:'Learning Management', task:'Review training requirements in Training Manager', who:'Manager', timing:'Following AD setup', how:'Training Manager Software'},
+      {id:'mg7',  cat:'Announcement', task:'Make company-wide announcement of new hire or promotion', who:'Manager', timing:'Day 1', how:''},
+      {id:'mg8',  cat:'Administrative', task:'Review Accountability Chart and revise if necessary', who:'Manager', timing:'Before start', how:'EOS'},
+      {id:'mg9',  cat:'First Day Prep', task:'Assign mentor if deemed necessary', who:'Manager', timing:'Before start', how:''},
+      {id:'mg10', cat:'IT & Systems Access', task:'Install Approvals app and train employee how to use', who:'Manager', timing:'1st week', how:'Via Teams / Approval app'},
+      {id:'mg11', cat:'First Day Prep – On-Site', task:'Coordinate on-site visit and roundtrip airport transportation', who:'Manager', timing:'Pre-start', how:''},
+      {id:'mg12', cat:'First Day Prep – On-Site', task:'Coordinate hotel transportation for all days of on-site visit', who:'Manager', timing:'Pre-start', how:''},
+      {id:'mg13', cat:'First Day Prep – Workspace', task:'Ensure workspace is set up (computer, monitor, keyboard, speakers, camera)', who:'Manager', timing:'Before start', how:''},
+      {id:'mg14', cat:'First Day Prep – Workspace', task:'Ensure employee has necessary office supplies', who:'Manager', timing:'Before start', how:''},
+      {id:'mg15', cat:'First Day Prep – Workspace', task:'Ensure employee has business cards if applicable', who:'Manager', timing:'Before start', how:''},
+      {id:'mg16', cat:'First Day Prep – Workspace', task:'Ensure employee has uniforms and/or shirts', who:'Manager', timing:'Before start', how:''},
+      {id:'mg17', cat:'First Day Prep – Workspace', task:'Ensure employee has office phone and/or cell phone', who:'Manager', timing:'Before start', how:''},
+      {id:'mg18', cat:'First Day Prep – Workspace', task:'Ensure employee has office chair (may wait for height-specific chair)', who:'Manager', timing:'Before start', how:''},
+      {id:'mg19', cat:'First Day Prep', task:'Create agenda for employee\'s first day', who:'Manager', timing:'Day before start', how:''},
+      {id:'mg20', cat:'Facilities Access', task:'Issue key and/or code access to Lockers/Warehouses', who:'Manager', timing:'Day 1', how:''},
+    ]
+  },
+  hr: {
+    label:'🏢 HR Tasks', icon:'🏢',
+    tasks:[
+      {id:'hr1',  cat:'Paylocity', task:'Create and launch Paylocity Onboarding Event', who:'HR', timing:'Pre-start', how:'Paylocity – Onboarding / Create Employee'},
+      {id:'hr2',  cat:'Paylocity', task:'Verify demographics and upload e-Verify documents in Paylocity', who:'HR', timing:'Prior to start date', how:'Email – click link and complete as instructed'},
+      {id:'hr3',  cat:'Paylocity', task:'Conduct eVerify in Paylocity', who:'HR', timing:'Within first 3 days of hire', how:'Paylocity – Onboarding / Employee #'},
+      {id:'hr4',  cat:'Paylocity', task:'Complete Paylocity Onboarding packet', who:'HR', timing:'After eVerify complete', how:'Paylocity – Onboarding / Finish Onboarding Packet'},
+      {id:'hr5',  cat:'Paylocity', task:'Add New Employee to Paylocity HR/Payroll', who:'HR', timing:'By Start Date', how:'Paylocity – HR/Payroll'},
+      {id:'hr6',  cat:'Paylocity', task:'Set up Time and Labor access in Paylocity', who:'HR', timing:'After eVerify complete', how:'Paylocity – Employee Payroll File / Time and Labor'},
+      {id:'hr7',  cat:'Paylocity', task:'Set Paylocity Benefit Classes', who:'HR', timing:'After eVerify complete', how:'Paylocity – Employee HR File / Benefits / Classes'},
+      {id:'hr8',  cat:'Paylocity', task:'Set Paylocity Benefit Accruals', who:'HR', timing:'After eVerify complete', how:'Paylocity – Employee HR File / Benefits / Time Off'},
+      {id:'hr9',  cat:'Paylocity', task:'Set up Draw (Earnings) in Paylocity', who:'HR', timing:'After eVerify complete', how:'Paylocity – Payroll Setup / Earnings'},
+      {id:'hr10', cat:'Paylocity', task:'Set up Vehicle Plan deduction or earnings in Paylocity', who:'HR', timing:'After eVerify complete', how:'Paylocity – Payroll Setup / Deductions'},
+      {id:'hr11', cat:'Paylocity', task:'Set up 401k 3% deduction in Paylocity', who:'HR', timing:'After eVerify complete', how:'Paylocity – Payroll Setup / Deductions'},
+      {id:'hr12', cat:'EASE Benefit Enrollment', task:'Add Employee in EASE', who:'HR', timing:'After eVerify complete', how:'EASE'},
+      {id:'hr13', cat:'EASE Benefit Enrollment', task:'Send Login Credentials to employee', who:'HR', timing:'After eVerify complete', how:'EASE'},
+      {id:'hr14', cat:'Facilities Access', task:'CBRE Wells Fargo – conduct iSecure background check for customer site access', who:'HR', timing:'Prior to onsite needs', how:'Via iSecure website'},
+    ]
+  },
+  labops: {
+    label:'🔬 Lab Manager & Ops Supervisor', icon:'🔬',
+    tasks:[
+      {id:'lo1',  cat:'Lab Manager – Uniforms', task:'Order Lab Coats', who:'Lab Manager', timing:'First Wednesday after start', how:'Onsite uniform company'},
+      {id:'lo2',  cat:'Lab Manager – Systems', task:'Create APS estore account', who:'Lab Manager', timing:'First week', how:'APS supply ordering system'},
+      {id:'lo3',  cat:'Ops. Supervisor – Safety', task:'Create user account in Keystone RMC', who:'Ops. Supervisor', timing:'Within 3 days of start', how:'Via Keystone portal'},
+      {id:'lo4',  cat:'Ops. Supervisor – Safety', task:'Assign trainings in RMC (PPE, Respirator, HazCom due within first week)', who:'Ops. Supervisor', timing:'Within 3 days of start', how:'Via Keystone portal'},
+      {id:'lo5',  cat:'Ops. Supervisor – Safety', task:'Create user account in SafetyCulture', who:'Ops. Supervisor', timing:'Within 3 days of start', how:'Via SafetyCulture website'},
+      {id:'lo6',  cat:'Ops. Supervisor – Safety', task:'Add employee to OSHALogs roster', who:'Ops. Supervisor', timing:'Within 7 days of start', how:'Via OSHALogs website'},
+      {id:'lo7',  cat:'Ops. Supervisor – Safety', task:'Schedule 30-min safety call (Injury Reporting, SafetyCulture, RMC, Respirator Fit Test, Chemical Transfer)', who:'Ops. Supervisor', timing:'Within 3 days of start', how:'Teams Meeting'},
+      {id:'lo8',  cat:'Ops. Supervisor – Safety', task:'Issue Concenta Authorization Form for Respirator Fit Test', who:'Ops. Supervisor', timing:'Within first 2 weeks', how:'Email form to employee (see SharePoint)'},
+      {id:'lo9',  cat:'Ops. Supervisor – PPE', task:'Order and issue Spill Kit: SSK-100', who:'Ops. Supervisor', timing:'Within 3 days of start', how:''},
+      {id:'lo10', cat:'Ops. Supervisor – PPE', task:'Order PPE', who:'Ops. Supervisor', timing:'Within 3 days of start', how:''},
+      {id:'lo11', cat:'Ops. Supervisor – Facilities', task:'Create security code for building access (onsite employees)', who:'Ops. Supervisor', timing:'Within 7 days of start', how:'Alarm system – upon manager request'},
+      {id:'lo12', cat:'Ops. Supervisor – Facilities', task:'Issue building key; update Employee Information sheet', who:'Ops. Supervisor', timing:'Within 7 days of start', how:'Hand off key; make copies as needed'},
+      {id:'lo13', cat:'Ops. Supervisor – Facilities', task:'Honeywell – submit employee info for customer site access', who:'Ops. Supervisor', timing:'Within 30 days of start', how:'Email Honeywell Rep'},
+      {id:'lo14', cat:'Ops. Supervisor – Uniforms', task:'Order Production Uniforms', who:'Ops. Supervisor', timing:'Within 7 days of start', how:'Onsite uniform company'},
+      {id:'lo15', cat:'Ops. Supervisor – Physical', task:'Schedule Physical (MN/VA plants)', who:'Ops. Supervisor', timing:'Within 7 days of start', how:'Call and make appointment'},
+    ]
+  },
+  salesops: {
+    label:'📊 Sales Ops PM Tasks', icon:'📊',
+    tasks:[
+      {id:'so1',  cat:'IT & Systems Access', task:'Set up Microsoft 365 Account (Active Directory, Duo); tie direct reports if Manager', who:'Sales Ops PM', timing:'Following hiring announcement', how:'Marco New Employee IT Template'},
+      {id:'so2',  cat:'IT & Systems Access', task:'Add employee as sales agent in Chempax', who:'Sales Ops PM', timing:'Following AD setup', how:'Chempax'},
+      {id:'so3',  cat:'IT & Systems Access', task:'Set up user in eChempax (CRM)', who:'Sales Ops PM', timing:'Following hiring announcement', how:'eChempax'},
+      {id:'so4',  cat:'Laptop / Computer', task:'Order computer equipment', who:'Sales Ops PM', timing:'Following hiring announcement', how:''},
+      {id:'so5',  cat:'Laptop / Computer', task:'Update Asset Manager', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so6',  cat:'Laptop / Computer', task:'Set up and load all required computer applications', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so7',  cat:'Laptop / Computer', task:'Test computer equipment with login credentials and app access', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so8',  cat:'Laptop / Computer', task:'Test Wi-Fi connectivity', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so9',  cat:'Laptop / Computer', task:'Test Chemtex Reports', who:'Sales Ops PM', timing:'After license and login established', how:''},
+      {id:'so10', cat:'Laptop / Computer', task:'Test Word, Excel, and PDF documents', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so11', cat:'Laptop / Computer', task:'Test eChempax', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so12', cat:'Cell Phone', task:'Set up DUO and issue cell phone', who:'Sales Ops PM', timing:'Once PC obtained', how:''},
+      {id:'so13', cat:'Cell Phone', task:'Add cell # to Active Directory; confirm all data correct (title, manager, dept, district)', who:'Sales Ops PM', timing:'Once new phone # obtained', how:'Active Directory'},
+      {id:'so14', cat:'IT & Systems Access', task:'Add user to commission program', who:'Sales Ops PM', timing:'Within 3 days of start', how:'Via email'},
+      {id:'so15', cat:'Learning Management', task:'Install Training Manager on supervisor\'s computer', who:'Sales Ops PM', timing:'Once PC obtained', how:'Contact Marco'},
+    ]
+  },
+};
+
+const DEFAULT_ORIENTATION = [
+  {id:'or1',  task:'30-Day Onboarding Roadmap', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'30 Day', freq:'Once'},
+  {id:'or2',  task:'60-Day Onboarding Roadmap', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'60 Day', freq:'Once'},
+  {id:'or3',  task:'90-Day Onboarding Roadmap', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'90 Day', freq:'Once'},
+  {id:'or4',  task:'120-Day Onboarding Roadmap', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'120 Day', freq:'Once'},
+  {id:'or5',  task:'150-Day Onboarding Roadmap', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'150 Day', freq:'Once'},
+  {id:'or6',  task:'180-Day Onboarding Roadmap', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'180 Day', freq:'Once'},
+  {id:'or7',  task:'Set up 1:1 meeting (monthly cadence)', how:'Outlook', trainer:'Manager', cat:'Evaluation', stage:'1st Week', freq:'Monthly'},
+  {id:'or8',  task:'Customer Experience overview – meet with CE Manager', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or9',  task:'Technical / Lab overview – meet with Technical Manager', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or10', task:'Operations overview – meet with Operations Manager', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or11', task:'Sales overview – meet with VP of Sales & Marketing', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or12', task:'Finance overview – meet with Finance Manager', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or13', task:'Document Control Coordinator overview', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or14', task:'Integrator overview – meet with VP of Operations', how:'Matrix meeting', trainer:'Manager', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or15', task:'HR Overview', how:'Meet with HR', trainer:'HR', cat:'Overview', stage:'1st Week', freq:'Once'},
+  {id:'or16', task:'Introduction to SharePoint (Intranet and how we use it)', how:'SharePoint', trainer:'Manager', cat:'Tools/Systems', stage:'1st Week', freq:'As Needed'},
+  {id:'or17', task:'Introduction to assigned Teams channels', how:'Microsoft Teams', trainer:'Manager', cat:'Tools/Systems', stage:'1st Week', freq:'As Needed'},
+  {id:'or18', task:'WFHR process for on-site corporate employees (remote policy)', how:'Review policy', trainer:'Manager', cat:'Tools/Systems', stage:'1st Week', freq:'As Needed'},
+  {id:'or19', task:'How to report a workplace injury', how:'SharePoint link (see doc)', trainer:'Manager', cat:'Process', stage:'1st Week', freq:'As Needed'},
+  {id:'or20', task:'Metrics / Goals / Rocks overview', how:'Power BI Dashboards, EOS', trainer:'Manager', cat:'Tools/Systems', stage:'1st Week', freq:'Once'},
+  {id:'or21', task:'Introduction to EOS (1:1s, L10s, Rocks, Individual Rock)', how:'EOS meeting', trainer:'Manager', cat:'Tools/Systems', stage:'1st Week', freq:'Once'},
+  {id:'or22', task:'Introduction to OneNote (CX OneNote)', how:'OneNote', trainer:'Manager', cat:'Tools/Systems', stage:'1st Week', freq:'Once'},
+  {id:'or23', task:'Introduction to LMS (Training Model)', how:'LMS365', trainer:'Admin II', cat:'Tools/Systems', stage:'3rd Week', freq:'Once'},
+  {id:'or24', task:'Read "What the Heck is EOS?" book', how:'Read book', trainer:'Manager', cat:'Tools/Systems', stage:'2nd Week', freq:'Once'},
+  {id:'or25', task:'Review Summer Half-day Fridays policy (on-site corporate employees)', how:'SharePoint', trainer:'Manager', cat:'Policy', stage:'1st Week', freq:'Once'},
+  {id:'or26', task:'Voya enrollment', how:'Voya', trainer:'HR', cat:'Setup', stage:'1st Week', freq:'Once'},
+  {id:'or27', task:'Paylocity training (timecard, time off, sick time)', how:'Paylocity', trainer:'HR', cat:'Orientation', stage:'1st Week', freq:'Once'},
+  {id:'or28', task:'Bill Pay training', how:'Bill.com', trainer:'Controller', cat:'Orientation', stage:'1st Week', freq:'Once'},
+  {id:'or29', task:'Scanning / Faxing – office equipment overview', how:'Office Equipment', trainer:'Admin I', cat:'Tools/Systems', stage:'1st Week', freq:'Once'},
+  {id:'or30', task:'Participate in ISO Audit', how:'Audit team', trainer:'Admin II', cat:'Internal Audits', stage:'Misc', freq:'As Needed'},
+  {id:'or31', task:'Benefits and enrollment material (Medical, Supplemental, Retirement)', how:'EASE', trainer:'HR', cat:'Benefits', stage:'1st Week', freq:'Once'},
+  {id:'or32', task:'Review company policies', how:'Chemtex Handbook', trainer:'HR', cat:'Policies', stage:'1st Week', freq:'Once'},
+  {id:'or33', task:'Review COP ownership', how:'Document Control', trainer:'Manager', cat:'Document Control', stage:'1st Week', freq:'Once'},
+  {id:'or34', task:'Review FOP', how:'Document Control', trainer:'Manager', cat:'Document Control', stage:'1st Week', freq:'Once'},
+  {id:'or35', task:'Review Forms Ownership', how:'Document Control', trainer:'Manager', cat:'Document Control', stage:'1st Week', freq:'Once'},
+  {id:'or36', task:'Review Work Instructions Ownership', how:'Document Control', trainer:'Manager', cat:'Document Control', stage:'1st Week', freq:'Once'},
+  {id:'or37', task:'Introduce employee; cover company history, org structure, mission and values', how:'In-person / Teams', trainer:'Manager', cat:'Introduction', stage:'1st Day', freq:'Once'},
+  {id:'or38', task:'Provide OECS credentials to employee', how:'', trainer:'HR', cat:'Setup', stage:'1st Week', freq:'Once'},
+];
+
+// ═══════════════════════════════════════════
+//  STORAGE
+// ═══════════════════════════════════════════
+const STORE_KEY = 'nhc_data_2026v2';
+
+function loadState() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { return {}; } }
+function saveState(s) { localStorage.setItem(STORE_KEY, JSON.stringify(s)); }
+
+function getChecked(id)   { return !!(loadState()['chk_'  + id]); }
+function getNote(id)      { return loadState()['note_' + id] || ''; }
+
+// Custom tasks stored per group
+function getCustomTasks(group)    { return loadState()['custom_tasks_' + group] || []; }
+function getCustomOrient()        { return loadState()['custom_orient'] || []; }
+function getDeletedIds()          { return loadState()['deleted_ids'] || []; }
+
+function setCustomTasks(group, arr) { const s = loadState(); s['custom_tasks_' + group] = arr; saveState(s); }
+function setCustomOrient(arr)       { const s = loadState(); s['custom_orient'] = arr; saveState(s); }
+function addDeletedId(id)           { const s = loadState(); const d = s['deleted_ids'] || []; if (!d.includes(id)) d.push(id); s['deleted_ids'] = d; saveState(s); }
+
+function toggleTask(id, val) {
+  const s = loadState(); s['chk_' + id] = val; saveState(s);
+  const row = document.getElementById('row-' + id);
+  if (row) { row.classList.toggle('completed', val); }
+  updateAllBadges(); updateProgress(); flashSave();
+}
+
+function saveNote(id, val) { const s = loadState(); s['note_' + id] = val; saveState(s); flashSave(); }
+
+function saveData() {
+  const s = loadState();
+  ['empName','empTitle','empDept','empDistrict','empManager','empStart','empAddress','empCity',
+   'empPersonalEmail','empPersonalCell','empCompanyEmail','empCompanyCell','empId','empKey',
+   'drawMonthly','drawEffective','drawFirst','drawExpiry','vehiclePlan','dlNumber','dlExpiry','dlState','empDob'
+  ].forEach(id => { const el = document.getElementById(id); if (el) s['field_' + id] = el.value; });
+  saveState(s); flashSave();
+}
+
+function loadInfoFields() {
+  const s = loadState();
+  ['empName','empTitle','empDept','empDistrict','empManager','empStart','empAddress','empCity',
+   'empPersonalEmail','empPersonalCell','empCompanyEmail','empCompanyCell','empId','empKey',
+   'drawMonthly','drawEffective','drawFirst','drawExpiry','vehiclePlan','dlNumber','dlExpiry','dlState','empDob'
+  ].forEach(id => { const el = document.getElementById(id); if (el && s['field_' + id] !== undefined) el.value = s['field_' + id]; });
+}
+
+// ═══════════════════════════════════════════
+//  RENDER
+// ═══════════════════════════════════════════
+function uid() { return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+
+function taskRowHTML(t, isOrient) {
+  const checked = getChecked(t.id);
+  const note    = getNote(t.id);
+  if (isOrient) {
+    const sched = getNote(t.id + '_sched');
+    const done  = getNote(t.id + '_done');
+    return `<div class="orient-row ${checked?'completed':''}" id="row-${t.id}">
+      <div class="task-check-wrap"><input type="checkbox" class="task-check" ${checked?'checked':''} onchange="toggleTask('${t.id}',this.checked)"></div>
+      <div class="task-content">
+        <div class="task-name">${esc(t.task)}</div>
+        <div class="task-how">${esc(t.how||'')}${t.stage?' · '+esc(t.stage):''}${t.freq?' · '+esc(t.freq):''}</div>
+      </div>
+      <div class="task-meta"><strong>${esc(t.trainer||'')}</strong></div>
+      <div class="task-meta">${esc(t.cat||'')}</div>
+      <div><input type="date" class="date-input" value="${esc(sched)}" onchange="saveNote('${t.id}_sched',this.value)"></div>
+      <div><input type="date" class="date-input" value="${esc(done)}" onchange="saveNote('${t.id}_done',this.value)"></div>
+      <div class="task-delete-wrap"><button class="task-delete-btn" title="Remove task" onclick="deleteTask('${t.id}','orientation')">×</button></div>
+    </div>`;
+  }
+  return `<div class="task-row ${checked?'completed':''}" id="row-${t.id}">
+    <div class="task-check-wrap"><input type="checkbox" class="task-check" ${checked?'checked':''} onchange="toggleTask('${t.id}',this.checked)"></div>
+    <div class="task-content">
+      <div class="task-name">${esc(t.task)}</div>
+      ${t.how?`<div class="task-how">${esc(t.how)}</div>`:''}
+    </div>
+    <div class="task-meta"><strong>${esc(t.who||'')}</strong></div>
+    <div class="task-timing">${t.timing?`<span class="timing-badge">${esc(t.timing)}</span>`:''}</div>
+    <div class="task-notes-wrap"><textarea class="task-note-input" placeholder="Add note…" rows="1" onchange="saveNote('${t.id}',this.value)">${esc(note)}</textarea></div>
+    <div class="task-delete-wrap"><button class="task-delete-btn" title="Remove task" onclick="deleteTask('${t.id}','${t._group||''}')">×</button></div>
+  </div>`;
+}
+
+function esc(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+function getVisibleTasks(groupKey) {
+  const deleted = getDeletedIds();
+  const defaults = (DEFAULT_TASKS[groupKey]?.tasks || []).filter(t => !deleted.includes(t.id)).map(t => ({...t, _group: groupKey}));
+  const custom   = getCustomTasks(groupKey).map(t => ({...t, _group: groupKey}));
+  return [...defaults, ...custom];
+}
+
+function getVisibleOrient() {
+  const deleted = getDeletedIds();
+  const defaults = DEFAULT_ORIENTATION.filter(t => !deleted.includes(t.id));
+  const custom   = getCustomOrient();
+  return [...defaults, ...custom];
+}
+
+function renderGroup(groupKey) {
+  const wrap = document.getElementById('section-' + groupKey);
+  if (!wrap) return;
+  const meta  = DEFAULT_TASKS[groupKey];
+  const tasks = getVisibleTasks(groupKey);
+
+  // Group by category
+  const cats = {};
+  tasks.forEach(t => { if (!cats[t.cat]) cats[t.cat] = []; cats[t.cat].push(t); });
+
+  let html = `<div class="section-header" onclick="toggleSection(this)">
+    <div class="section-header-left">
+      <span class="section-icon">${meta.icon}</span>
+      <span class="section-title">${meta.label.replace(/^\S+\s/,'')}</span>
+      <span class="section-badge" id="badge-${groupKey}">0 / ${tasks.length}</span>
+    </div>
+    <span class="section-chevron open">▾</span>
+  </div>
+  <div class="section-body">
+    <div class="tasks-thead"><span>✓</span><span>Task</span><span>Owner</span><span>Timing</span><span>Notes</span><span></span></div>`;
+
+  Object.entries(cats).forEach(([cat, items]) => {
+    html += `<div class="cat-group"><div class="cat-header">${esc(cat)}</div>`;
+    items.forEach(t => { html += taskRowHTML(t, false); });
+    html += `</div>`;
+  });
+
+  // Add task form
+  html += `<div class="add-task-bar">
+    <div class="add-task-fields">
+      <input type="text" id="new-task-${groupKey}" placeholder="New task description…">
+      <input type="text" id="new-who-${groupKey}" placeholder="Owner">
+      <input type="text" id="new-timing-${groupKey}" placeholder="Timing">
+      <input type="text" id="new-cat-${groupKey}" placeholder="Category">
+      <button class="btn btn-add btn-sm" onclick="addTask('${groupKey}')">+ Add Task</button>
+    </div>
+    <div class="add-task-subrow">
+      <input type="text" id="new-how-${groupKey}" placeholder="How / where (optional)…">
+    </div>
+  </div>`;
+
+  html += `</div>`;
+  wrap.innerHTML = html;
+  updateBadge(groupKey);
+}
+
+function renderOrientation() {
+  const wrap = document.getElementById('section-orientation');
+  if (!wrap) return;
+  const items = getVisibleOrient();
+
+  let html = `<div class="section-header" onclick="toggleSection(this)">
+    <div class="section-header-left">
+      <span class="section-icon">🎓</span>
+      <span class="section-title">Orientation Checklist</span>
+      <span class="section-badge" id="badge-orientation">0 / ${items.length}</span>
+    </div>
+    <span class="section-chevron open">▾</span>
+  </div>
+  <div class="section-body">
+    <div class="orient-thead"><span>✓</span><span>Task / How</span><span>Trainer</span><span>Category</span><span>Scheduled</span><span>Completed</span><span></span></div>`;
+
+  items.forEach(t => { html += taskRowHTML(t, true); });
+
+  html += `<div class="add-orient-bar">
+    <div class="add-orient-fields">
+      <input type="text" id="new-or-task" placeholder="New orientation task…">
+      <input type="text" id="new-or-trainer" placeholder="Trainer">
+      <input type="text" id="new-or-cat" placeholder="Category">
+      <input type="text" id="new-or-how" placeholder="How / where">
+      <input type="text" id="new-or-stage" placeholder="Stage (e.g. 1st Week)">
+      <button class="btn btn-add btn-sm" onclick="addOrientTask()">+ Add Task</button>
+    </div>
+  </div></div>`;
+
+  wrap.innerHTML = html;
+  updateBadge('orientation');
+}
+
+// ═══════════════════════════════════════════
+//  ADD / DELETE TASKS
+// ═══════════════════════════════════════════
+function addTask(groupKey) {
+  const taskEl   = document.getElementById('new-task-' + groupKey);
+  const whoEl    = document.getElementById('new-who-' + groupKey);
+  const timingEl = document.getElementById('new-timing-' + groupKey);
+  const catEl    = document.getElementById('new-cat-' + groupKey);
+  const howEl    = document.getElementById('new-how-' + groupKey);
+
+  const taskText = taskEl.value.trim();
+  if (!taskText) { taskEl.focus(); taskEl.style.borderColor = '#faaf40'; setTimeout(()=>taskEl.style.borderColor='',1500); return; }
+
+  const newTask = {
+    id:      uid(),
+    task:    taskText,
+    who:     whoEl.value.trim()    || '',
+    timing:  timingEl.value.trim() || '',
+    cat:     catEl.value.trim()    || 'General',
+    how:     howEl.value.trim()    || '',
+  };
+
+  const existing = getCustomTasks(groupKey);
+  existing.push(newTask);
+  setCustomTasks(groupKey, existing);
+
+  taskEl.value = ''; whoEl.value = ''; timingEl.value = ''; catEl.value = ''; howEl.value = '';
+  renderGroup(groupKey);
+  updateProgress();
+  flashSave();
+}
+
+function addOrientTask() {
+  const taskEl    = document.getElementById('new-or-task');
+  const trainerEl = document.getElementById('new-or-trainer');
+  const catEl     = document.getElementById('new-or-cat');
+  const howEl     = document.getElementById('new-or-how');
+  const stageEl   = document.getElementById('new-or-stage');
+
+  const taskText = taskEl.value.trim();
+  if (!taskText) { taskEl.focus(); taskEl.style.borderColor = '#faaf40'; setTimeout(()=>taskEl.style.borderColor='',1500); return; }
+
+  const newTask = {
+    id:      uid(),
+    task:    taskText,
+    trainer: trainerEl.value.trim() || '',
+    cat:     catEl.value.trim()     || 'General',
+    how:     howEl.value.trim()     || '',
+    stage:   stageEl.value.trim()   || '',
+    freq:    '',
+  };
+
+  const existing = getCustomOrient();
+  existing.push(newTask);
+  setCustomOrient(existing);
+
+  taskEl.value = ''; trainerEl.value = ''; catEl.value = ''; howEl.value = ''; stageEl.value = '';
+  renderOrientation();
+  updateProgress();
+  flashSave();
+}
+
+function deleteTask(id, groupKey) {
+  if (!confirm('Remove this task? It will be hidden from the checklist.')) return;
+  addDeletedId(id);
+
+  // Also remove from custom lists if it's a custom task
+  if (groupKey === 'orientation') {
+    const custom = getCustomOrient().filter(t => t.id !== id);
+    setCustomOrient(custom);
+    renderOrientation();
+  } else if (groupKey && DEFAULT_TASKS[groupKey]) {
+    const custom = getCustomTasks(groupKey).filter(t => t.id !== id);
+    setCustomTasks(groupKey, custom);
+    renderGroup(groupKey);
+  }
+  updateProgress();
+  flashSave();
+}
+
+// ═══════════════════════════════════════════
+//  PROGRESS & BADGES
+// ═══════════════════════════════════════════
+function getAllTaskIds() {
+  let ids = [];
+  Object.keys(DEFAULT_TASKS).forEach(k => getVisibleTasks(k).forEach(t => ids.push(t.id)));
+  getVisibleOrient().forEach(t => ids.push(t.id));
+  return ids;
+}
+
+function updateProgress() {
+  const ids  = getAllTaskIds();
+  const done = ids.filter(id => getChecked(id)).length;
+  const pct  = ids.length ? Math.round(done / ids.length * 100) : 0;
+  document.getElementById('progressFill').style.width = pct + '%';
+  document.getElementById('progressLabel').textContent = `${done} / ${ids.length} tasks complete (${pct}%)`;
+}
+
+function updateBadge(key) {
+  const badge = document.getElementById('badge-' + key);
+  if (!badge) return;
+  const items = key === 'orientation' ? getVisibleOrient() : getVisibleTasks(key);
+  const total = items.length;
+  const done  = items.filter(t => getChecked(t.id)).length;
+  badge.textContent = `${done} / ${total}`;
+  badge.classList.toggle('done', done === total && total > 0);
+}
+
+function updateAllBadges() {
+  Object.keys(DEFAULT_TASKS).forEach(k => updateBadge(k));
+  updateBadge('orientation');
+}
+
+// ═══════════════════════════════════════════
+//  UI HELPERS
+// ═══════════════════════════════════════════
+function switchTab(id, btn) {
+  document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+
+function toggleSection(header) {
+  const body    = header.nextElementSibling;
+  const chevron = header.querySelector('.section-chevron');
+  const open    = chevron.classList.toggle('open');
+  body.style.display = open ? '' : 'none';
+}
+
+let saveTimer;
+function flashSave() {
+  const el = document.getElementById('saveIndicator');
+  el.classList.add('show');
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => el.classList.remove('show'), 2200);
+}
+
+function confirmClear() { document.getElementById('clearModal').classList.add('open'); }
+function closeModal()   { document.getElementById('clearModal').classList.remove('open'); }
+function clearAll() {
+  const s = loadState();
+  const preserved = {};
+  Object.keys(DEFAULT_TASKS).forEach(k => {
+    const ct = s['custom_tasks_' + k];
+    if (ct && ct.length) preserved['custom_tasks_' + k] = ct;
+  });
+  const co = s['custom_orient'];
+  if (co && co.length) preserved['custom_orient'] = co;
+  localStorage.removeItem(STORE_KEY);
+  if (Object.keys(preserved).length) saveState(preserved);
+  closeModal();
+  location.reload();
+}
+
+// ═══════════════════════════════════════════
+//  SIGN-OFF
+// ═══════════════════════════════════════════
+const SIGNOFF_FIELDS = [
+  { key:'employee', nameId:'so-emp-name', dateId:'so-emp-date', titleId:null },
+  { key:'manager',  nameId:'so-mgr-name', dateId:'so-mgr-date', titleId:'so-mgr-title' },
+  { key:'hr',       nameId:'so-hr-name',  dateId:'so-hr-date',  titleId:'so-hr-title' },
+];
+
+function saveSignoff() {
+  const s = loadState();
+  SIGNOFF_FIELDS.forEach(f => {
+    s['so_' + f.key + '_name']  = document.getElementById(f.nameId)?.value || '';
+    s['so_' + f.key + '_date']  = document.getElementById(f.dateId)?.value || '';
+    if (f.titleId) s['so_' + f.key + '_title'] = document.getElementById(f.titleId)?.value || '';
+  });
+  saveState(s);
+  updateSignoffStatus();
+  flashSave();
+}
+
+function loadSignoffFields() {
+  const s = loadState();
+  SIGNOFF_FIELDS.forEach(f => {
+    const nameEl = document.getElementById(f.nameId);
+    const dateEl = document.getElementById(f.dateId);
+    if (nameEl) nameEl.value = s['so_' + f.key + '_name'] || '';
+    if (dateEl) dateEl.value = s['so_' + f.key + '_date'] || '';
+    if (f.titleId) {
+      const titleEl = document.getElementById(f.titleId);
+      if (titleEl) titleEl.value = s['so_' + f.key + '_title'] || '';
+    }
+  });
+  updateSignoffStatus();
+}
+
+function updateSignoffStatus() {
+  let allSigned = true;
+  SIGNOFF_FIELDS.forEach(f => {
+    const name   = document.getElementById(f.nameId)?.value.trim() || '';
+    const date   = document.getElementById(f.dateId)?.value || '';
+    const el     = document.getElementById('status-' + f.key);
+    const signed = name && date;
+    if (!signed) allSigned = false;
+    if (!el) return;
+    if (signed) {
+      const fmt = new Date(date + 'T00:00:00').toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric'});
+      el.className = 'signoff-status-row signed';
+      el.textContent = '✅ Signed by ' + name + ' on ' + fmt;
+    } else {
+      el.className = 'signoff-status-row unsigned';
+      el.textContent = 'Awaiting signature';
+    }
+  });
+  const banner = document.getElementById('signoff-complete-banner');
+  if (banner) banner.style.display = allSigned ? 'flex' : 'none';
+}
+
+// ═══════════════════════════════════════════
+//  INIT
+// ═══════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  Object.keys(DEFAULT_TASKS).forEach(k => renderGroup(k));
+  renderOrientation();
+  loadInfoFields();
+  loadSignoffFields();
+  updateAllBadges();
+  updateProgress();
+
+  document.querySelectorAll('.info-field input, .info-field select').forEach(el => {
+    el.addEventListener('change', saveData);
+  });
+
+  document.getElementById('clearModal').addEventListener('click', e => {
+    if (e.target === e.currentTarget) closeModal();
+  });
+});
+</script>
+</body>
+</html>
